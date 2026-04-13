@@ -1,0 +1,9 @@
+INFO: System running normally
+INFO: Request processed successfully
+ERROR: Database connection failed
+WARNING: High memory usage detected
+INFO: System stable
+ERROR: Disk failure detected
+ERROR: Server crashed
+ERROR: test working now
+ERROR: CPU overheating detected
